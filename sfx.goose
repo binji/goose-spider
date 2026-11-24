@@ -2,6 +2,7 @@
 // tick of a deal, a flip, a soft refusal, chimes for a finished run and a
 // fanfare for a win.
 import std;
+import os;
 import math;
 import audio;
 
@@ -73,7 +74,7 @@ fn make_nope() -> audio::Sound {
 
 fn init_sfx() {
     sound_on = audio::open();
-    if sound_on { make_sounds(); }
+    if sound_on { make_sounds(); } else { write_stderr(str("audio: ", audio::error(), " (playing without sound)\n")); }
 }
 
 fn make_sounds() {
