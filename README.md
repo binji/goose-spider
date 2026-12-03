@@ -4,6 +4,8 @@ Spider Solitaire written in [Goose](../goose), drawn with
 [goose_gfx2d](../goose_gfx2d) and [goose_imgui](../goose_imgui) on
 [goose_gfx](../goose_gfx).
 
+![A two-suit game in progress](docs/screenshot.webp)
+
 - One, two or four suits, dealt from two decks.
 - Drag a run of cards, or click it to send it to the best place. The run
   under the pointer lifts, and while you carry one the places it can go
